@@ -78,13 +78,13 @@
       },
       "PDFsharp-MigraDoc": {
         "type": "Direct",
-        "requested": "[6.2.4, )",
-        "resolved": "6.2.4",
-        "contentHash": "ZlRUJaAAo4K2oMt1v02GTeGOHIOoOvcH1e1WYMpunCG1MK8jd4EBrbzSHoYSN7yOfKWFtOIUfzvmKhRGPsyWQQ==",
+        "requested": "[6.5.1, )",
+        "resolved": "6.5.1",
+        "contentHash": "0c6GQifahoEaZp/C5VZIozDX+hhHOmsXzLF4fCFPvEHUbCYWdB72PY0FXpxlx/p0FSjEnq0DKh+dLE3XVKZTUg==",
         "dependencies": {
           "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
-          "PDFsharp": "6.2.4",
-          "System.Security.Cryptography.Pkcs": "8.0.1"
+          "PDFsharp": "6.5.1",
+          "System.Security.Cryptography.Pkcs": "8.0.2"
         }
       },
       "System.Security.Cryptography.Pkcs": {
@@ -164,6 +164,11 @@
           "Avalonia.Skia": "11.2.3"
         }
       },
+      "empira.License": {
+        "type": "Transitive",
+        "resolved": "7.0.0",
+        "contentHash": "2jIKI2POPgf0LU7whschdoB2XCicGIbMBIxRdKCCMWC+4cMSRvuJBHSJhEA++G2gaz2jf3YbNkn9f0/lHM1d7Q=="
+      },
       "ExCSS": {
         "type": "Transitive",
         "resolved": "4.1.4",
@@ -226,11 +231,12 @@
       },
       "PDFsharp": {
         "type": "Transitive",
-        "resolved": "6.2.4",
-        "contentHash": "GhTr9F1uOYXHCIEOB5PXIgqn5a8WLsJL2m0eewTA0IvY1j6N4HGXHKKmEyB90/N6vrjmYamf41V9zbmdW2HY3g==",
+        "resolved": "6.5.1",
+        "contentHash": "qKeMhMOBGkE5RODLFATLsH8aeDHgHNvxryHzLxH9cEzMH9j4TJkM2c30L81bJwxfdg235IJlcqzwdE9KZcoYgQ==",
         "dependencies": {
           "Microsoft.Extensions.Logging.Abstractions": "8.0.3",
-          "System.Security.Cryptography.Pkcs": "8.0.1"
+          "System.Security.Cryptography.Pkcs": "8.0.2",
+          "empira.License": "7.0.0"
         }
       },
       "ShimSkiaSharp": {
